@@ -1,0 +1,4 @@
+external_id,name,email,phone,status
+C001,Ana Costa,ana@example.com,(21) 99186-5330,active
+C002,Bruno Lima,bruno@example.com,21977774444,Em atendimento
+C003,Carla Souza,carla@example.com,2133332222,inactive

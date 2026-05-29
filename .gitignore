@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.venv/
+report.md
+data-quality-report.md
+.env
